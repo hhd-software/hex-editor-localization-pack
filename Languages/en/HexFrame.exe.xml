@@ -1220,6 +1220,11 @@
 	<Message key="Volume" description="Option: Volume"/>
 	<!--<Message key="Open as Read-Only" description="Option: Open as Read-Only"/>-->
 
+	<!-- Scripting validation errors -->
+	<Message key="Missing required property" description="Scripting error: Missing required property" value="Missing required property {name}">
+		<Param name="name" style="p"/>
+	</Message>
+	
 	<Message key="Value is out of range" description="Scripting error: Value passed in script is out of range" value="Specified value {value} is out of range for parameter {parameter}: [{from} ‥ {to}{exclusive?}){|exclusive}]{?exclusive}" revision="2">
 		<Param name="parameter" style="p"/>
 		<Param name="value" style="p"/>
@@ -1429,6 +1434,23 @@
 	</Message>
 
 	<Message key="AlignmentHeader" description="Field: Alignment" value="Alignment"/>
+	<Message key="Padwith" description="Field: Pad with" value="Pad with"/>
+	<Enumeration key="OnThe" description="Field: pad pattern on the …">
+		<Item text="on the right"/>
+		<Item text="on the left"/>
+	</Enumeration>
+
+	<Enumeration key="PadWithPredefined" description="Predefined 'pad with' values">
+		<Item text="Zero (\x00)"/>
+		<Item text="Space (\x20)"/>
+		<Item text="Tab (\\t)"/>
+		<Item text="Dot (.)"/>
+		<Item text="Comma (,)"/>
+		<Item text="Colon (:)"/>
+		<Item text="Semicolon (;)"/>
+		<Item text="Underscore (_)"/>
+		<Item text="Dash (-)"/>
+	</Enumeration>
 
 	<Message key="DefaultAlignment" description="Default alignment" value="Default{has default?} ({alignment}){?has default}">
 		<Param name="alignment"/>
