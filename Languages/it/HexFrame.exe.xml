@@ -324,6 +324,7 @@
   <Message key="Auto" value="Automatico" revision="0" />
   <Message key="Physical disk" value="Disco fisico" revision="0" />
   <Message key="Volume" value="Volume" revision="0" />
+  <Message key="Missing required property" value="Proprietà obbligatoria {name} mancante" revision="0" />
   <Message key="Value is out of range" value="Il valore specificato {value} non rientra nell'intervallo consentito per il parametro {parameter}: [{from} ‥ {to}{exclusive?}){|exclusive}]{?exclusive}" revision="2" />
   <Message key="Value must be less" value="Il parametro {parameter} richiede un valore {exclusive?}inferiore a{|exclusive}o uguale a{?exclusive} {maxval}, ma è stato invece passato {value}." revision="1" />
   <Message key="Value must be greater" value="Il parametro {parameter} richiede un valore {exclusive?}maggiore di{|exclusive}maggiore o uguale a{?exclusive} {minval}, ma è stato invece passato {value}." revision="1" />
@@ -455,6 +456,7 @@
   <Message key="Big endian" value="Big endian" revision="0" />
   <Message key="ConfigurationError" value="Hex Editor Neo non è in uno stato valido. Reinstallare l'applicazione per risolvere il problema.{has additional info?}\n\nUlteriori informazioni:\n{has error code?}\n  • Errore: {error message} ({error code}){?has error code}{has description?}\n  • {description}{?has description}\n\nPremere [[[bCtrl+C]]] per copiare questo testo negli Appunti e[[[h#[https://hhdsoftware.com/dispatch/hex8/broken-installation]#contatta l'assistenza]]] per ricevere aiuto.{?has additional info}" revision="2" />
   <Message key="AlignmentHeader" value="Allineamento" revision="0" />
+  <Message key="Padwith" value="Riempisci con" revision="0" />
   <Message key="DefaultAlignment" value="Predefinito{has default?} ({alignment}){?has default}" revision="0" />
   <Message key="InvalidAlignment" value="Allineamento specificato non valido: l'allineamento deve essere un valore intero positivo (expressions supported)." revision="0" />
   <Message key="Delete prompt" value="Questa operazione non può essere annullata. Sei sicuro di voler continuare?" revision="0" />
@@ -976,5 +978,20 @@
   <Enumeration key="CompatActiveActions">
     <Item value="Continua l'esecuzione" revision="0" />
     <Item value="Rimuovi le impostazioni di compatibilità e riavvia l'applicazione" revision="0" />
+  </Enumeration>
+  <Enumeration key="OnThe">
+    <Item value="a destra" revision="0" />
+    <Item value="a sinistra" revision="0" />
+  </Enumeration>
+  <Enumeration key="PadWithPredefined">
+    <Item value="Zero (\x00)" revision="0" />
+    <Item value="Spazio (\x20)" revision="0" />
+    <Item value="Tabulazione (\\t)" revision="0" />
+    <Item value="Punto (.)" revision="0" />
+    <Item value="Virgola (,)" revision="0" />
+    <Item value="Due punti (:)" revision="0" />
+    <Item value="Punto e virgola (;)" revision="0" />
+    <Item value="Underscore (_)" revision="0" />
+    <Item value="Trattino (-)" revision="0" />
   </Enumeration>
 </Language>

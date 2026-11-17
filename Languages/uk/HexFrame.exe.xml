@@ -324,6 +324,7 @@
   <Message key="Auto" value="Автоматично" revision="0" />
   <Message key="Physical disk" value="Фізичний диск" revision="0" />
   <Message key="Volume" value="Том" revision="0" />
+  <Message key="Missing required property" value="Відсутня обов’язкова властивість {name}" revision="0" />
   <Message key="Value is out of range" value="Зазначене значення {value} виходить за межі діапазону для параметра {parameter}: [{from} ‥ {to}{exclusive?}){|exclusive}]{?exclusive}" revision="2" />
   <Message key="Value must be less" value="Параметр {parameter} очікує значення {exclusive?}яке менше{|exclusive}або дорівнює{?exclusive} {maxval}, але замість цього було передано {value}." revision="1" />
   <Message key="Value must be greater" value="Параметр {parameter} очікує значення {exclusive?}більше ніж{|exclusive}не менше ніж{?exclusive} {minval}, але замість цього було передано {value}." revision="1" />
@@ -455,6 +456,7 @@
   <Message key="Big endian" value="Зворотний порядок байтів" revision="1" />
   <Message key="ConfigurationError" value="Hex Editor Neo перебуває в недійсній стані. Переінсталюйте програму, щоб виправити це.{has additional info?}\n\nДодаткова інформація:\n{has error code?}\n  • Помилка: {error message} ({error code}){?has error code}{has description?}\n  • {description}{?has description}\n\nНатисніть [[[bCtrl+C]]], щоб скопіювати цей текст у буфер обміну та[[[h#[https://hhdsoftware.com/dispatch/hex8/broken-installation]#зв'язатися з підтримкою]]] для отримання допомоги.{?has additional info}" revision="2" />
   <Message key="AlignmentHeader" value="Вирівнювання" revision="0" />
+  <Message key="Padwith" value="Заповнити" revision="0" />
   <Message key="DefaultAlignment" value="Стандартне{has default?} ({alignment}){?has default}" revision="0" />
   <Message key="InvalidAlignment" value="Вказано недійсне вирівнювання: вирівнювання повинно бути додатним цілим числом (expressions supported)." revision="0" />
   <Message key="Delete prompt" value="Цю операцію неможливо скасувати. Ви впевнені, що хочете продовжити?" revision="0" />
@@ -976,5 +978,20 @@
   <Enumeration key="CompatActiveActions">
     <Item value="Продовжити" revision="0" />
     <Item value="Вимкнути налаштування сумісності та перезапустити програму" revision="0" />
+  </Enumeration>
+  <Enumeration key="OnThe">
+    <Item value="праворуч" revision="0" />
+    <Item value="ліворуч" revision="0" />
+  </Enumeration>
+  <Enumeration key="PadWithPredefined">
+    <Item value="Ноль (\x00)" revision="0" />
+    <Item value="Пробіл (\x20)" revision="0" />
+    <Item value="Табуляція (\\t)" revision="0" />
+    <Item value="Крапка (.)" revision="0" />
+    <Item value="Кома (,)" revision="0" />
+    <Item value="Двокрапка (:)" revision="0" />
+    <Item value="Крапка з комою (;)" revision="0" />
+    <Item value="Підкреслення (_)" revision="0" />
+    <Item value="Тире (-)" revision="0" />
   </Enumeration>
 </Language>

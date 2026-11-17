@@ -324,6 +324,7 @@
   <Message key="Auto" value="Auto" revision="0" />
   <Message key="Physical disk" value="Disco físico" revision="0" />
   <Message key="Volume" value="Volume" revision="0" />
+  <Message key="Missing required property" value="Falta a propriedade obrigatória {name}" revision="0" />
   <Message key="Value is out of range" value="O valor especificado {value} está fora do intervalo para o parâmetro {parameter}: [{from} ‥ {to}{exclusive?}){|exclusive}]{?exclusive}" revision="2" />
   <Message key="Value must be less" value="O parâmetro {parameter} espera um valor {exclusive?}menor que{|exclusive}menor ou igual a{?exclusive} {maxval}, mas foi passado {value} em vez disso." revision="1" />
   <Message key="Value must be greater" value="O parâmetro {parameter} espera um valor {exclusive?}maior que{|exclusive}maior ou igual a{?exclusive} {minval}, mas foi passado {value} em vez disso." revision="1" />
@@ -455,6 +456,7 @@
   <Message key="Big endian" value="Big endian" revision="0" />
   <Message key="ConfigurationError" value="O Hex Editor Neo está num estado inválido. Reinstale a aplicação para corrigir o problema.{has additional info?}\n\nInformações adicionais:\n{has error code?}\n  • Erro: {error message} ({error code}){?has error code}{has description?}\n  • {description}{?has description}\n\nPressione [[[bCtrl+C]]] para copiar este texto para a área de transferência e[[[h#[https://hhdsoftware.com/dispatch/hex8/broken-installation]#contactar o Suporte]]] para obter assistência.{?has additional info}" revision="2" />
   <Message key="AlignmentHeader" value="Alinhamento" revision="0" />
+  <Message key="Padwith" value="Preencher com" revision="0" />
   <Message key="DefaultAlignment" value="Predefinido{has default?} ({alignment}){?has default}" revision="0" />
   <Message key="InvalidAlignment" value="Alinhamento inválido especificado: o alinhamento deve ser um valor inteiro positivo (expressions supported)." revision="0" />
   <Message key="Delete prompt" value="Esta operação não pode ser desfeita. Tem a certeza de que deseja continuar?" revision="0" />
@@ -976,5 +978,20 @@
   <Enumeration key="CompatActiveActions">
     <Item value="Continuar a execução" revision="0" />
     <Item value="Remover configurações de compatibilidade e reiniciar o aplicativo" revision="0" />
+  </Enumeration>
+  <Enumeration key="OnThe">
+    <Item value="à direita" revision="0" />
+    <Item value="à esquerda" revision="0" />
+  </Enumeration>
+  <Enumeration key="PadWithPredefined">
+    <Item value="Zero (\x00)" revision="0" />
+    <Item value="Espaço (\x20)" revision="0" />
+    <Item value="Tabulação (\\t)" revision="0" />
+    <Item value="Ponto (.)" revision="0" />
+    <Item value="Vírgula (,)" revision="0" />
+    <Item value="Dois-pontos (:)" revision="0" />
+    <Item value="Ponto e vírgula (;)" revision="0" />
+    <Item value="Sublinhado (_)" revision="0" />
+    <Item value="Traço (-)" revision="0" />
   </Enumeration>
 </Language>

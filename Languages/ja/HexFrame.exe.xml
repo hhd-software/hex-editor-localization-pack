@@ -323,6 +323,7 @@
   <Message key="Auto" value="自動" revision="0" />
   <Message key="Physical disk" value="物理ディスク" revision="0" />
   <Message key="Volume" value="ボリューム" revision="0" />
+  <Message key="Missing required property" value="必要なプロパティ {name} がありません" revision="0" />
   <Message key="Value is out of range" value="指定された値 {value} は、パラメーター {parameter} の範囲外です : [{from} ‥ {to}{exclusive?}){|exclusive}]{?exclusive}" revision="2" />
   <Message key="Value must be less" value="パラメーター {parameter} には {maxval} {exclusive?}未満{|exclusive}以下{?exclusive} の値が必要ですが、代わりに {value} が渡されました。" revision="1" />
   <Message key="Value must be greater" value="パラメーター {parameter} には {minval} {exclusive?}を超える{|exclusive}以上{?exclusive} の値が必要ですが、代わりに {value} が渡されました。" revision="1" />
@@ -453,6 +454,7 @@
   <Message key="Big endian" value="ビッグエンディアン" revision="0" />
   <Message key="ConfigurationError" value="Hex Editor Neoが無効な状態です。修正するにはアプリケーションを再インストールしてください。{has additional info?}\n\n追加情報:\n{has error code?}\n  • エラー: {error message} ({error code}){?has error code}{has description?}\n  • {description}{?has description}\n\nこのテキストをクリップボードにコピーするには[[[bCtrl+C]]]を押し、サポートについては[[[h#[https://hhdsoftware.com/dispatch/hex8/broken-installation]#サポートに連絡]]]してください。{?has additional info}" revision="2" />
   <Message key="AlignmentHeader" value="整列" revision="0" />
+  <Message key="Padwith" value="埋める値" revision="0" />
   <Message key="DefaultAlignment" value="デフォルト{has default?} ({alignment}){?has default}" revision="0" />
   <Message key="InvalidAlignment" value="無効なアラインメントが指定されました: アラインメントは正の整数値である必要があります(式はサポートされています)。" revision="0" />
   <Message key="Delete prompt" value="この操作は元に戻せません。続行してもよろしいですか？" revision="0" />
@@ -974,5 +976,20 @@
   <Enumeration key="CompatActiveActions">
     <Item value="実行を継続" revision="0" />
     <Item value="互換性設定を削除してアプリケーションを再起動する" revision="0" />
+  </Enumeration>
+  <Enumeration key="OnThe">
+    <Item value="右側" revision="0" />
+    <Item value="左側" revision="0" />
+  </Enumeration>
+  <Enumeration key="PadWithPredefined">
+    <Item value="ゼロ (\x00)" revision="0" />
+    <Item value="スペース (\x20)" revision="0" />
+    <Item value="タブ (\\t)" revision="0" />
+    <Item value="ピリオド (.)" revision="0" />
+    <Item value="カンマ (,)" revision="0" />
+    <Item value="コロン (:)" revision="0" />
+    <Item value="セミコロン (;)" revision="0" />
+    <Item value="下線 (_)" revision="0" />
+    <Item value="ダッシュ (-)" revision="0" />
   </Enumeration>
 </Language>

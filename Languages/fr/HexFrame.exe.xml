@@ -324,6 +324,7 @@
   <Message key="Auto" value="Automatique" revision="0" />
   <Message key="Physical disk" value="Disque physique" revision="0" />
   <Message key="Volume" value="Volume" revision="0" />
+  <Message key="Missing required property" value="Propriété obligatoire {name} manquante" revision="0" />
   <Message key="Value is out of range" value="La valeur spécifiée {value} est hors de la plage pour le paramètre {parameter}: [{from} ‥ {to}{exclusive?}){|exclusive}]{?exclusive}" revision="2" />
   <Message key="Value must be less" value="Le paramètre {parameter} attend une valeur {exclusive?}inférieure à{|exclusive}inférieure ou égale à{?exclusive} {maxval}, mais c'est {value} qui a été transmis à la place." revision="1" />
   <Message key="Value must be greater" value="Le paramètre {parameter} attend une valeur {exclusive?}supérieure à{|exclusive}supérieure ou égale à{?exclusive} {minval}, mais c'est {value} qui a été transmis à la place." revision="1" />
@@ -455,6 +456,7 @@
   <Message key="Big endian" value="Big endian" revision="1" />
   <Message key="ConfigurationError" value="Hex Editor Neo est dans un état invalide. Réinstallez l'application pour le corriger.{has additional info?}\n\nInformations supplémentaires :\n{has error code?}\n  • Erreur : {error message} ({error code}){?has error code}{has description?}\n  • {description}{?has description}\n\nAppuyez sur [[[bCtrl+C]]] pour copier ce texte dans le presse-papiers et[[[h#[https://hhdsoftware.com/dispatch/hex8/broken-installation]#contacter le Support]]] pour obtenir de l'aide.{?has additional info}" revision="2" />
   <Message key="AlignmentHeader" value="Alignement" revision="0" />
+  <Message key="Padwith" value="Remplir avec" revision="0" />
   <Message key="DefaultAlignment" value="Par défaut{has default?} ({alignment}){?has default}" revision="0" />
   <Message key="InvalidAlignment" value="Alignement invalide spécifié : l'alignement doit être une valeur entière positive (expressions supported)." revision="0" />
   <Message key="Delete prompt" value="Cette opération ne peut pas être annulée. Voulez-vous vraiment continuer ?" revision="0" />
@@ -976,5 +978,20 @@
   <Enumeration key="CompatActiveActions">
     <Item value="Poursuivre l'exécution" revision="0" />
     <Item value="Supprimer les paramètres de compatibilité et relancer l'application" revision="0" />
+  </Enumeration>
+  <Enumeration key="OnThe">
+    <Item value="à droite" revision="0" />
+    <Item value="à gauche" revision="0" />
+  </Enumeration>
+  <Enumeration key="PadWithPredefined">
+    <Item value="Zéro (\x00)" revision="0" />
+    <Item value="Espace (\x20)" revision="0" />
+    <Item value="Tabulation (\\t)" revision="0" />
+    <Item value="Point (.)" revision="0" />
+    <Item value="Virgule (,)" revision="0" />
+    <Item value="Deux-points (:)" revision="0" />
+    <Item value="Point-virgule (;)" revision="0" />
+    <Item value="Souligné (_)" revision="0" />
+    <Item value="Tiret (-)" revision="0" />
   </Enumeration>
 </Language>

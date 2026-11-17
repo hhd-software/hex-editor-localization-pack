@@ -324,6 +324,7 @@
   <Message key="Auto" value="Автоматически" revision="0" />
   <Message key="Physical disk" value="Физический диск" revision="0" />
   <Message key="Volume" value="Том" revision="0" />
+  <Message key="Missing required property" value="Отсутствует обязательное свойство {name}" revision="0" />
   <Message key="Value is out of range" value="Указанное значение {value} выходит за пределы диапазона для параметра {parameter}: [{from} ‥ {to}{exclusive?}){|exclusive}]{?exclusive}" revision="2" />
   <Message key="Value must be less" value="Параметр {parameter} должен принимать значение{exclusive?}меньше{|exclusive}или равно{?exclusive} {maxval}, но вместо этого был передан {value}." revision="1" />
   <Message key="Value must be greater" value="Параметр {parameter} должен принимать значение {exclusive?}большее, чем{|exclusive}не меньше{?exclusive} {minval}, но вместо этого было передано значение {value}." revision="1" />
@@ -455,6 +456,7 @@
   <Message key="Big endian" value="Big endian" revision="0" />
   <Message key="ConfigurationError" value="Hex Editor Neo находится в некорректном состоянии. Переустановите приложение, чтобы исправить это.{has additional info?}\n\nДополнительная информация:\n{has error code?}\n  • Ошибка: {error message} ({error code}){?has error code}{has description?}\n  • {description}{?has description}\n\nНажмите [[[bCtrl+C]]], чтобы скопировать этот текст в буфер обмена и[[[h#[https://hhdsoftware.com/dispatch/hex8/broken-installation]#связаться с поддержкой]]] для получения помощи.{?has additional info}" revision="2" />
   <Message key="AlignmentHeader" value="Выравнивание" revision="0" />
+  <Message key="Padwith" value="Заполнить" revision="0" />
   <Message key="DefaultAlignment" value="По умолчанию{has default?} ({alignment}){?has default}" revision="0" />
   <Message key="InvalidAlignment" value="Указано недопустимое выравнивание: выравнивание должно быть положительным целым числом (expressions supported)." revision="0" />
   <Message key="Delete prompt" value="Эту операцию нельзя отменить. Вы уверены, что хотите продолжить?" revision="0" />
@@ -976,5 +978,20 @@
   <Enumeration key="CompatActiveActions">
     <Item value="Продолжить" revision="0" />
     <Item value="Отключить настройки совместимости и перезапустить приложение" revision="0" />
+  </Enumeration>
+  <Enumeration key="OnThe">
+    <Item value="справа" revision="0" />
+    <Item value="слева" revision="0" />
+  </Enumeration>
+  <Enumeration key="PadWithPredefined">
+    <Item value="Ноль (\x00)" revision="0" />
+    <Item value="Пробел (\x20)" revision="0" />
+    <Item value="Табуляция (\\t)" revision="0" />
+    <Item value="Точка (.)" revision="0" />
+    <Item value="Запятая (,)" revision="0" />
+    <Item value="Двоеточие (:)" revision="0" />
+    <Item value="Точка с запятой (;)" revision="0" />
+    <Item value="Подчёркивание (_)" revision="0" />
+    <Item value="Пропуск (-)" revision="0" />
   </Enumeration>
 </Language>

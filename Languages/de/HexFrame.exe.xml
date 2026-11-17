@@ -324,6 +324,7 @@
   <Message key="Auto" value="Auto" revision="0" />
   <Message key="Physical disk" value="Physischen datenträger" revision="0" />
   <Message key="Volume" value="Volume" revision="0" />
+  <Message key="Missing required property" value="Erforderliche Eigenschaft {name} fehlt" revision="0" />
   <Message key="Value is out of range" value="Der angegebene Wert {value} liegt außerhalb des Bereichs für den Parameter {parameter}: [{from} ‥ {to}{exclusive?}){|exclusive}]{?exclusive}" revision="2" />
   <Message key="Value must be less" value="Der Parameter {parameter} erwartet einen Wert {exclusive?}der kleiner als{|exclusive}oder gleich{?exclusive} {maxval} ist, aber stattdessen wurde {value} übergeben." revision="1" />
   <Message key="Value must be greater" value="Der Parameter {parameter} erwartet einen Wert, der {exclusive?}größer als{|exclusive}größer oder gleich{?exclusive} {minval} ist, stattdessen wurde jedoch {value} übergeben." revision="1" />
@@ -455,6 +456,7 @@
   <Message key="Big endian" value="Big endian" revision="0" />
   <Message key="ConfigurationError" value="Hex Editor Neo befindet sich in einem ungültigen Zustand. Installieren Sie die Anwendung neu, um das Problem zu beheben.{has additional info?}\n\nZusätzliche Informationen:\n{has error code?}\n  • Fehler: {error message} ({error code}){?has error code}{has description?}\n  • {description}{?has description}\n\nDrücken Sie [[[bStrg+C]]], um diesen Text in die Zwischenablage zu kopieren und[[[h#[https://hhdsoftware.com/dispatch/hex8/broken-installation]#kontakt zum Support]]] um Hilfe zu erhalten.{?has additional info}" revision="2" />
   <Message key="AlignmentHeader" value="Ausrichtung" revision="0" />
+  <Message key="Padwith" value="Auffüllen mit" revision="0" />
   <Message key="DefaultAlignment" value="Standard{has default?} ({alignment}){?has default}" revision="0" />
   <Message key="InvalidAlignment" value="Ungültige Ausrichtung angegeben: Die Ausrichtung muss ein positiver ganzzahliger Wert sein (expressions supported)." revision="0" />
   <Message key="Delete prompt" value="Dieser Vorgang kann nicht rückgängig gemacht werden. Möchten Sie wirklich fortfahren?" revision="0" />
@@ -976,5 +978,20 @@
   <Enumeration key="CompatActiveActions">
     <Item value="Ausführung fortsetzen" revision="0" />
     <Item value="Entfernen Sie die Kompatibilitätseinstellungen und starten Sie die Anwendung neu" revision="0" />
+  </Enumeration>
+  <Enumeration key="OnThe">
+    <Item value="rechts" revision="0" />
+    <Item value="links" revision="0" />
+  </Enumeration>
+  <Enumeration key="PadWithPredefined">
+    <Item value="Null (\x00)" revision="0" />
+    <Item value="Leerzeichen (\x20)" revision="0" />
+    <Item value="Tabulator (\\t)" revision="0" />
+    <Item value="Punkt (.)" revision="0" />
+    <Item value="Komma (,)" revision="0" />
+    <Item value="Doppelpunkt (:)" revision="0" />
+    <Item value="Semikolon (;)" revision="0" />
+    <Item value="Unterstrich (_)" revision="0" />
+    <Item value="Bindestrich (-)" revision="0" />
   </Enumeration>
 </Language>

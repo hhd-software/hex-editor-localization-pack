@@ -314,6 +314,7 @@
   <Message key="Auto" value="自动" revision="0" />
   <Message key="Physical disk" value="物理磁盘" revision="0" />
   <Message key="Volume" value="卷" revision="0" />
+  <Message key="Missing required property" value="缺少必需的属性 {name}" revision="0" />
   <Message key="GenericError" value="执行操作时出错： {text}{has_code?} ({code}){?has_code}" revision="0" />
   <Message key="clr.default_colors" value="默认UI颜色" revision="0" />
   <Message key="clr.default_colors.background" value="背景" revision="0" />
@@ -424,6 +425,7 @@
   <Message key="Ready" value="就绪" revision="0" />
   <Message key="Little endian" value="小端" revision="0" />
   <Message key="Big endian" value="大端" revision="0" />
+  <Message key="Padwith" value="填充值" revision="0" />
   <Message key="Start" value="开始地址" revision="0" />
   <Message key="End" value="结束地址" revision="0" />
   <Message key="Size" value="大小" revision="0" />
@@ -937,5 +939,20 @@
   <Enumeration key="CompatActiveActions">
     <Item value="继续执行" revision="0" />
     <Item value="删除兼容性设置并重新启动应用程序" revision="0" />
+  </Enumeration>
+  <Enumeration key="OnThe">
+    <Item value="右侧" revision="0" />
+    <Item value="左侧" revision="0" />
+  </Enumeration>
+  <Enumeration key="PadWithPredefined">
+    <Item value="零 (\x00)" revision="0" />
+    <Item value="空格 (\x20)" revision="0" />
+    <Item value="制表符 (\\t)" revision="0" />
+    <Item value="句点 (.)" revision="0" />
+    <Item value="逗号 (,)" revision="0" />
+    <Item value="冒号 (:)" revision="0" />
+    <Item value="分号 (;)" revision="0" />
+    <Item value="下划线 (_)" revision="0" />
+    <Item value="短横线 (-)" revision="0" />
   </Enumeration>
 </Language>
